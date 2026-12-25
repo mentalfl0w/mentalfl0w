@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Dylan Liu&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 220, Total Commits  (last year) : 2742, Total PRs: 176, Total Issues: 53, Contributed to (last year): 45</desc>
+        <desc id="descId">Total Stars Earned: 220, Total Commits  (last year) : 2744, Total PRs: 178, Total Issues: 53, Contributed to (last year): 45</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 56.294115208914974;
+        stroke-dashoffset: 56.14422673649793;
       }
     }
   
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >176</text>
+      >178</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
